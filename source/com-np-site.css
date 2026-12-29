@@ -12,3 +12,4 @@ footer{background:#050d18;color:#fff;padding:90px 0 60px}footer p{margin:14px 0 
 @media (max-width:900px){.hero{min-height:0}.hero .in{grid-template-columns:1fr;padding:118px 0 70px;gap:36px}.face{order:-1;justify-self:start;max-width:220px}.kfw,.aicol{grid-template-columns:1fr}.arts{grid-template-columns:1fr}}
 @media (max-width:900px){.say{min-height:2.8em}}
 @media (min-width:901px){.work .ent ol li{font-size:clamp(42px,4.3vw,72px);white-space:nowrap}}
+@media (min-width:901px){.teach .big{font-size:clamp(38px,4.7vw,76px)}.teach .hall{margin-top:-60px}}
