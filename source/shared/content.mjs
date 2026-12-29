@@ -2,10 +2,10 @@
 export const L={linkedin:"https://linkedin.com/in/ShramishKafle",github:"https://github.com/shramish2057",medium:"https://medium.com/@shramish4",youtube:"https://www.youtube.com/watch?v=BghNS6JaqDA",spotify:"https://open.spotify.com/show/3X4L7m0m7jiysgjMs4LqKA",aicol:"https://aicol.org"};
 export default {
  title:"Shramish Kafle, automation architect for AI and infrastructure",
- description:"Shramish Kafle is an automation architect for AI and infrastructure. Senior Solutions Architect at KfW Bank, co-founder of AICOL, speaker and teacher of AI engineering and AI leadership.",
+ description:"Shramish Kafle is an automation architect for AI and infrastructure, Senior Solutions Architect at KfW Bank, co-founder of AICOL, international conference speaker and AI engineering trainer.",
  nav:[["work","Work"],["talks","Talks"],["teaching","Teaching"],["writing","Writing"],["projects","Projects"],["travel","Travel"],["podcast","Podcast"],["resume","Resume"]],
- hero:{h:"Automation architect for AI and infrastructure",p:"I'm a Senior Solutions Architect at KfW Bank and co-founder of AICOL, the AI Community of Leaders. I also teach AI engineering and AI leadership.",a:"Watch my talk",b:"Download resume"},
- typed:["an automation architect","a solutions architect at KfW Bank","co-founder of AICOL","an AI engineering teacher","a conference speaker"],
+ hero:{h:"Automation architect for AI and infrastructure",p:"I'm a Senior Solutions Architect at KfW Bank and co-founder of AICOL, the AI Community of Leaders. I speak at international conferences, and I work as an educator and trainer in AI engineering and AI leadership. More than 300 engineers have learned with me in talks, workshops and courses.",a:"Watch my talk",b:"Download resume"},
+ typed:["an automation architect","a solutions architect at KfW Bank","co-founder of AICOL","an international conference speaker","an AI engineering educator and trainer"],
  names:["KfW","AICOL","Porsche","Volkswagen","MHP","KSB"],
  work:{h:"What I do today",
   kfw:{n:"KfW Bank",r:"Senior Solutions Architect, since August 2025",p:"At KfW I work on automation for the whole bank: infrastructure, IT services, observability and AI. I define the target architecture, make the business case and plan the delivery with the teams.",
