@@ -1,0 +1,5 @@
+All fonts in this folder are free under the SIL Open Font License 1.1 (https://openfontlicense.org), including web use and self-hosting.
+archivo.woff2          Archivo (variable weight and width), Copyright 2020 The Archivo Project Authors
+funnel-display.woff2   Funnel Display (variable weight), Copyright 2024 The Funnel Project Authors
+funnel-sans.woff2      Funnel Sans (variable weight), Copyright 2024 The Funnel Project Authors
+schibsted.woff2        Schibsted Grotesk (variable weight), Copyright 2023 The Schibsted-Grotesk Project Authors
