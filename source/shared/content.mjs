@@ -1,7 +1,11 @@
 // All words of both websites. Facts: resume (December 2026), talk pages, Maven profile text.
 export const L={linkedin:"https://linkedin.com/in/ShramishKafle",github:"https://github.com/shramish2057",medium:"https://medium.com/@shramish4",youtube:"https://www.youtube.com/watch?v=BghNS6JaqDA",spotify:"https://open.spotify.com/show/3X4L7m0m7jiysgjMs4LqKA",aicol:"https://aicol.org"};
 export default {
- title:"Shramish Kafle, automation architect for AI and infrastructure",
+ lang:"en",
+ title:"Shramish Kafle | AI Engineering & Automation Architect",
+ np:{title:"Shramish Kafle | Solutions Architect, Speaker and AI Trainer",description:"The personal website of Shramish Kafle: talks at WeAreDevelopers and DevOps Pro Europe, AI workshops, open source research, Medium articles, the podcast Signals in the Noise and travel photos."},
+ spec:"I specialise in AI engineering, agentic architecture and infrastructure automation.",
+ ui:{menu:"Menu",main:"Main",wadAlt:"Session page of WeAreDevelopers World Congress: Using LLM Agents to Automate Operational Tasks in Kubernetes, with Shramish Kafle",term:"Example of a failed rollout that an agent explains and a person approves",slide:"First slide of the talk Building a Fully Autonomous Disaster Recovery Pipeline for Kubernetes on AWS",hall:"A lecture hall with 300 people. The seats fill up and a wave goes out from the speaker.",pod:"Cover of the podcast Signals in the Noise",sahara:"A row of camels on the ridge of a dune in the Sahara",larger:"Show larger",photo:"Photo",close:"Close"},
  description:"Shramish Kafle specialises in AI engineering, agentic architecture and infrastructure automation. Senior Solutions Architect at KfW Bank, co-founder of AICOL and international speaker.",
  nav:[["work","Work"],["talks","Talks"],["teaching","Teaching"],["writing","Writing"],["projects","Projects"],["travel","Travel"],["podcast","Podcast"],["resume","Resume"]],
  hero:{h:"Automation architect for AI and infrastructure",p:"I'm a Senior Solutions Architect at KfW Bank and co-founder of AICOL, the AI Community of Leaders. I speak at international conferences, and I work as an educator and trainer in AI engineering and AI leadership. I've worked on enterprise projects across KfW, Porsche, Volkswagen and KSB.",a:"Watch my talk",b:"Download resume"},
