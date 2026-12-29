@@ -3,7 +3,7 @@ export const L={linkedin:"https://linkedin.com/in/ShramishKafle",github:"https:/
 export default {
  title:"Shramish Kafle, automation architect for AI and infrastructure",
  description:"Shramish Kafle is an automation architect for AI and infrastructure. Senior Solutions Architect at KfW Bank, co-founder of AICOL, speaker and teacher of AI engineering and AI leadership.",
- nav:[["work","Work"],["talks","Talks"],["teaching","Teaching"],["writing","Writing"],["podcast","Podcast"],["projects","Projects"],["travel","Travel"],["resume","Resume"]],
+ nav:[["work","Work"],["talks","Talks"],["teaching","Teaching"],["writing","Writing"],["projects","Projects"],["travel","Travel"],["podcast","Podcast"],["resume","Resume"]],
  hero:{h:"Automation architect for AI and infrastructure",p:"I'm a Senior Solutions Architect at KfW Bank and co-founder of AICOL, the AI Community of Leaders. I also teach AI engineering and AI leadership.",a:"Watch my talk",b:"Download resume"},
  typed:["an automation architect","a solutions architect at KfW Bank","co-founder of AICOL","an AI engineering teacher","a conference speaker"],
  names:["KfW","AICOL","Porsche","Volkswagen","MHP","KSB"],
