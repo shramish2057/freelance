@@ -73,3 +73,4 @@ section{scroll-margin-top:72px}.in{width:min(1248px,100% - 48px);margin:auto}.le
 @media (min-width:901px){.hall{margin-top:-128px}}
 @media (max-width:900px){.tb{grid-template-columns:1fr}.hall{margin-top:10px}}
 @media (min-width:901px){.hall{margin-top:-96px}.teach .tb{gap:24px 48px}}
+.hall canvas{width:80%}@media (min-width:901px){.hall{margin-top:-40px}.teach .hall{margin-top:-40px}}@media (max-width:900px){.hall canvas{margin:0 auto}}
