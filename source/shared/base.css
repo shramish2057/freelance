@@ -53,3 +53,4 @@ section{scroll-margin-top:72px}.in{width:min(1248px,100% - 48px);margin:auto}.le
 .travel+.pod{background:linear-gradient(115deg,var(--c800),var(--c600))}.travel+.pod .btn{background:#fff;color:var(--c900)}
 .travel+.pod li .pl{background:#fff;color:var(--c800)}
 .im img{padding:0;object-fit:cover;mix-blend-mode:normal}
+.hero p{max-width:40em}@media (min-width:901px) and (max-height:820px){.hero .names{margin-top:18px}}
