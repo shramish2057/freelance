@@ -5,6 +5,7 @@ linkedin:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" 
 export const social=()=>[["linkedin","LinkedIn"],["medium","Medium"],["github","GitHub"],["youtube","YouTube"],["spotify","Spotify"]].map(([k,n])=>`<a href="${L[k]}" target="_blank" rel="noopener" aria-label="${n}">${I[k]}<span>${n}</span></a>`).join("");
 const w=C.work,t=C.talks,T=C.teach,p=C.pod,W=C.write,P=C.proj,R=C.resume;
 export const S={
+ent:`<section id="enterprise" class="ent"><div class="in"><div class="eh"><h2>${C.ent.h}</h2><p class="lead">${e(C.ent.p)}</p></div><ul class="en">${C.ent.n.map(n=>`<li class="rise">${n}</li>`).join("")}</ul></div></section>`,
 work:`<section id="work" class="work"><div class="in"><h2>${w.h}</h2><article class="kfw rise"><div class="kt"><h3>${w.kfw.n}</h3><p class="role">${w.kfw.r}</p><p class="lead">${e(w.kfw.p)}</p></div><ul>${w.kfw.l.map(([a,b])=>`<li><h4>${a}</h4><p>${e(b)}</p></li>`).join("")}</ul></article><article class="aicol rise"><div><h3>${w.aicol.n}</h3><p class="role">${w.aicol.r}</p></div><div><p class="lead">${e(w.aicol.p)}</p>${x(L.aicol,w.aicol.a+I.go,"btn ghost")}</div></article></div></section>`,
 flow:`<section id="flow" class="flow" style="--n:${C.flow.s.length}"><div class="stick"><div class="in"><h2>${C.flow.h}</h2><p class="lead">${e(C.flow.p)}</p><div class="line" aria-hidden="true"><i></i><b></b></div><ol>${C.flow.s.map(([a,b])=>`<li><span></span><h3>${a}</h3><p>${e(b)}</p></li>`).join("")}</ol></div></div></section>`,
 talks:`<section id="talks" class="talks"><div class="in"><h2>${t.h}</h2>
