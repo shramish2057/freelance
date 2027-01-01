@@ -1,0 +1,14 @@
+/* article pages on shramish.netlify.app */
+.phead{color:#fff;padding:clamp(116px,11vw,168px) 0 clamp(56px,6vw,88px);background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/40px 40px,radial-gradient(90% 120% at 60% 40%,#14508f,#143f72 45%,#0c1c33 100%)}
+.phead .in{display:grid;grid-template-columns:7fr 6fr;gap:clamp(32px,5vw,80px);align-items:center}.phead h1{font-size:clamp(38px,4.6vw,66px);font-weight:var(--wh);letter-spacing:var(--ls);line-height:1.06}.phead .by{margin:22px 0 30px;font-size:20px;font-weight:600}.phead img{width:100%;height:auto;border-radius:16px;display:block}
+.post{width:min(780px,100% - 48px);margin:clamp(48px,6vw,84px) auto clamp(76px,9vw,120px);font-size:19px;line-height:1.68}
+.post>p,.post>ul{margin:0 0 24px}.post>p:first-child{font-size:clamp(21px,1.8vw,24px);line-height:1.5;font-weight:600;color:var(--c950)}
+.post h2{font-size:clamp(29px,3vw,40px);margin:68px 0 20px;color:var(--c950)}.post h3{margin:44px 0 16px;color:var(--c950)}
+.post ul{list-style:disc;padding-left:26px}.post li{margin:0 0 10px;padding-left:4px}.post li::marker{color:var(--c600)}
+.post a{color:var(--c700);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.post a:hover{color:var(--c600)}
+.post code{font:600 .86em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--c100);border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}
+.post pre{background:var(--c950);color:#eaf3fd;border-radius:14px;padding:24px 26px;overflow-x:auto;margin:0 0 30px;line-height:1.55}.post pre code{background:none;padding:0;font-size:15px;font-weight:500;color:inherit;overflow-wrap:normal;white-space:pre}
+.post figure{margin:38px auto 44px;max-width:620px}.post figure svg{display:block;width:100%;height:auto}
+.post pre code span{display:inline;background:none;padding:0;margin:0;border-radius:0;aspect-ratio:auto;overflow:visible;color:inherit}.post pre code>span{line-height:inherit}.post pre code span.kw,.post pre code span.cf,.post pre code span.im,.post pre code span.op{color:#81c8fb}.post pre code span.st,.post pre code span.ss,.post pre code span.sc{color:#ffc285}.post pre code span.co,.post pre code span.do{color:#a9bfd8}.post pre code span.dv,.post pre code span.fl,.post pre code span.va.cn{color:#ffb066}.post pre code a{display:none}
+@media (max-width:900px){.phead .in{grid-template-columns:1fr}.post{font-size:18px}.post pre{margin-inline:-12px;padding:20px 18px}.post pre code{font-size:14px}}
+.post pre code span{border:0;text-decoration:none;box-shadow:none}@media (min-width:1000px){.post pre{margin-inline:-64px;padding-inline:38px}}

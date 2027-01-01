@@ -16,6 +16,12 @@ d=U(d,bx(p-vec3(0,-.36,1.07),vec3(.52,.21,.035),.03),2.);d=U(d,bx(p-vec3(0,-.36,
 for(int i=0;i<7;i++){float f=float(i);vec3 c=p-vec3(0,.02,-.78+f*.255);c.yz=rot(-.07)*c.yz;float up=i==3?.62:.30-.035*f;float m=5.;d=U(d,bx(c-vec3(0,up-.10,0),vec3(1.20,.72,.026),.02),m);
 float tx=-.80+mod(f*2.,5.)*.40;float tm=i==3?3.:(mod(f,3.)<.5?8.:(mod(f,3.)<1.5?1.:4.));d=U(d,bx(c-vec3(tx,up+.70,0),vec3(.27,.17,.030),.03),tm);
 if(i==3){d=U(d,bx(c-vec3(-.25,up+.42,.03),vec3(.72,.030,.012),.008),6.);d=U(d,bx(c-vec3(-.45,up+.30,.03),vec3(.52,.030,.012),.008),9.);}}
-return vec2(d.x*.80,d.y);}''')}
+return vec2(d.x*.80,d.y);}'''),
+'rl':(BLU,ORG,'''vec2 map(vec3 p){p.yz=rot(.16)*p.yz;p.xz=rot(-.44)*p.xz;QW=p;p.y+=.06;vec2 d=vec2(bx(p,vec3(1.22,1.62,.10),.09),4.);
+d=U(d,bx(p-vec3(0,-.10,.13),vec3(1.05,1.38,.035),.02),5.);d=U(d,bx(p-vec3(0,1.44,.20),vec3(.46,.17,.10),.05),2.);d=U(d,tz(p-vec3(0,1.66,.17),.15,.045),2.);
+d=U(d,bx(p-vec3(-.42,.86,.18),vec3(.44,.060,.02),.012),6.);
+for(int i=0;i<4;i++){float y=.50-float(i)*.27;d=U(d,bx(p-vec3(-.34+(mod(float(i),2.)<.5?0.:-.09),y,.18),vec3(.52-(mod(float(i),2.)<.5?0.:.09),.036,.016),.012),9.);d=U(d,bx(p-vec3(.68,y,.18),vec3(.20,.036,.016),.012),9.);}
+d=U(d,bx(p-vec3(-.02,-.60,.18),vec3(.88,.014,.014),.008),6.);d=U(d,bx(p-vec3(-.58,-.86,.18),vec3(.28,.055,.02),.012),6.);
+vec3 s=p-vec3(.80,-.98,.36);s.xz=rot(.10)*s.xz;d=U(d,cz(s,.62,.13,.06),8.);d=U(d,tz(s-vec3(0,0,.13),.50,.022),5.);d=U(d,cap(s,vec3(-.24,-.01,.16),vec3(-.06,-.20,.16),.068),5.);d=U(d,cap(s,vec3(-.06,-.20,.16),vec3(.27,.20,.16),.068),5.);return vec2(d.x*.85,d.y);}''')}
 for n,(a,b,body) in S.items():
     open(n+'.html','w').write('<!doctype html><meta charset=utf-8><style>html,body{margin:0;overflow:hidden}canvas{width:100vw;height:100vh;display:block}</style><canvas id=c></canvas><script>'+lib+'</script><script>const q=new URLSearchParams(location.search),W=+q.get("w");draw('+json.dumps(body)+','+json.dumps(a)+','+json.dumps(b)+','+json.dumps(DOT)+',W,W*10/16,+q.get("aa"))</script>')
